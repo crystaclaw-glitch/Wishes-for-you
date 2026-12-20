@@ -17,7 +17,7 @@ function burst(x,y,ch='✦'){for(let k=0;k<9;k++){const s=document.createElement
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
 $$('.rv').forEach(r=>io.observe(r));
 // pohon
-const WS=["Semoga rezekimu sebanyak salju ❄","Semoga selalu dikelilingi orang baik","Semoga 2027 isinya hal yang kamu tunggu","Semoga hatimu hangat, apa pun cuacanya","Semoga tawamu makin sering","Makasih ya, udah jadi temanku"];
+const WS=["Semoga segala lelahnya kamu bisa berbuah manis nanti","Semoga apa yang kamu mau bisa tercapai","Semoga kamu panjang umur","Semoga kamu selalu bahagia dan tertawa teyuss","Semoga kamu engga sedih sedih lagi","Semoga kamu engga dijahatin orang"];
 const CL=['#f2b6c0','#c8283a','#f2c14e','#f6ead7','#7fb98f'];let wi=0;
 $$('.or').forEach(o=>o.onclick=e=>{o.classList.remove('sw');void o.getBoundingClientRect();o.classList.add('sw');o.setAttribute('fill',CL[Math.floor(Math.random()*CL.length)]);$('#wish').textContent=WS[wi++%WS.length];burst(e.clientX,e.clientY)});
 // manusia salju
@@ -27,6 +27,6 @@ B.forEach((b,i)=>b.onclick=e=>{have.add(i);P[i].classList.add('show');ref();
  const r=$('#sm-svg').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height*(i<3?.8-i*.2:.4),'❄');
  if(have.size==8){$('#page').classList.add('done');$('#hi').classList.add('on');$('#again').classList.add('on')}});
 $('#again').onclick=()=>{have.clear();P.forEach(p=>p.classList.remove('show'));$('#page').classList.remove('done');$('#hi').classList.remove('on');$('#again').classList.remove('on');ref()};
-const GG=["hehe, geli!","jangan dicolek, dingin!","Merry Christmas!","aku nggak bakal meleleh kok","halo, Solasta!"];let gi=0;
+const GG=["hehe, geli!","jangan dicolek, dingin!","Merry Christmas!","aku nggak bakal meleleh kok","halo, Danzel!"];let gi=0;
 $('#sm-svg').onclick=e=>{if(have.size<8)return;$('#hi').textContent=GG[gi++%GG.length];burst(e.clientX,e.clientY,'❄')};
 ref();
